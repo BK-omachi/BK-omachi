@@ -1,7 +1,6 @@
 <p align="center">
 
 ![GitHub followers](https://img.shields.io/github/followers/BK-omachi?style=for-the-plastic&color=green=FOLLOWERS)
-
 ![](https://komarev.com/ghpvc/?username=BK-omachi&style=plastic&color=8A2BE2&label=⠀⠀_View+ʚɞ+　&base=180051606)
     
   </div>
