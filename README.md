@@ -2,7 +2,7 @@
 
 ![GitHub followers](https://img.shields.io/github/followers/BK-omachi?style=for-the-plastic&color=green=FOLLOWERS)
 
-![](https://komarev.com/ghpvc/?username=BK-omachi&style=plastic&color=8A2BE2&label=⠀⠀_View+ʚ₍ᐢ ›̥̥̥ ༝ ‹̥̥̥ ᐢ₎ɞ+　&base=180051606)
+![](https://komarev.com/ghpvc/?username=BK-omachi&style=plastic&color=8A2BE2&label=⠀⠀_View+ʚ₍ᐢᐢ₎ɞ+　&base=180051606)
     
   </div>
 
