@@ -6,7 +6,7 @@
   </div>
   
   “Tôi đem những lời cay nghiệt ném vào người, 
-  người lại nhặt chúng về mà thương tôi.”
+  người nhặt chúng về mà thương tôi.”
   </div>
 
   ꒰ 🎄 ꒱ DECO/COLOR MY TREE !
