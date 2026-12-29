@@ -9,7 +9,7 @@
   người nhặt chúng về mà thương tôi.”
   </div>
 
-  ꒰ 🎄 ꒱ DECO/COLOR MY TREE !
+  ꒰ 🐰 ꒱ SIGN MY ATA !
     </div>
   
 <p align="center">
