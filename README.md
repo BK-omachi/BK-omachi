@@ -8,6 +8,13 @@
   “Tôi đem những lời cay nghiệt ném vào người, 
   người nhặt chúng về mà thương tôi.”
   </div>
+  I'm more active on X, where I share my sketches and illustrations.
+
+Feel free to visit, interact, or just say hello. I'd love to meet more artists!
+</div>
+
+<a href="https://x.com/KamikuixxKizuki">X</a>
+<a href="https://www.instagram.com/kii.wv_?fqnt=aDRhdjh0cHE1cm9t">Instagram</a>
 
   ꒰ 🐰 ꒱ SIGN MY ATA !
     </div>
